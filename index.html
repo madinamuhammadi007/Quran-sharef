@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body onscroll="topbar()">
+     <div class="contianer">
+        <div class="bar" >
+          <i class="fa-solid fa-bars"></i>
+        </div>
+         <div class="controls">
+    <div class="icon-moon">🌙</div>
+    <div class="language-box">
+        <button class="langu" id="languagebtn">
+        </button>
+        <div class="language-menu" id="languageMenu">
+            <button data-lang = "fa" id="farsi">فارسی</button>
+            <button data-lang = "ar" id="arabia">العربیه</button>
+            <button data-lang= "en" id="English">English</button>
+        </div>
+    </div>
+</div>
+
+<div class="menu">
+    <nav>
+        <ul>
+            <li>
+                <a href="#خانه">
+                    <i class="fa-solid fa-house"></i>
+                    <span data-key="home">خانه</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="#صوت">
+                    <i class="fa-solid fa-headphones"></i>
+                    <span data-key="audio">صوت</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="#تفسیر">
+                    <i class="fa-solid fa-circle-info"></i>
+                    <span data-key="tafsir">تفسیر</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="#درباره قرآنکریم">
+                    <i class="fa-solid fa-book-open-reader"></i>
+                    <span data-key="quranlogo">درباره قرآنکریم</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="#تماس با ما">
+                    <i class="fa-solid fa-phone"></i>
+                    <span data-key="tamas">تماس با ما</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</div>
+             <div class="logo">
+                <div class="matn"><span data-key="title">القرآنکریم </span></div>
+                 <div class="img1">
+                <img src="image/image1.png">
+            </div>
+                
+            </div>
+        </div>
+     <header class="header">
+         <video autoplay muted loop playsinline id="bg-video">
+    <source src="video/video1.mp4" type="video/mp4">
+       </video>
+     </header>
+
+         <a href="#" class="top">
+            <i id="arrow" class="fa-solid fa-circle-arrow-up"></i>
+          </a>
+        
+    <div class="section">
+        <div class="sidebar">
+    
+         <div class="audio-box">
+
+                <h3 data-key="ThesoundoftheHolyQuran" id="صوت">صوت قرآنکریم</h3>
+                <audio id="quranAudio" controls></audio>
+
+                <button id="playBtn" class="play-btn">
+                    <i class="fa-solid fa-play"></i>
+                </button>
+
+                <input type="range" id="progress" value="0" min="0">
+
+                <div class="audio-item">
+                    <span id="currentTime">00:00</span>
+                    /
+                    <span id="duration">00:00</span>
+                </div>
+
+                <div class="volume-box">
+                    <i class="fa-solid fa-volume-high"></i>
+                    <input type="range" id="volume" min="0" max="1" step="0.1" value="1">
+                </div>
+                
+<div class="reciter-box">
+    <h3 data-key="selectreciter">انتخاب قاری</h3>
+<select id="reciterSelect">
+
+    <option data-key="alafasy"  value="ar.alafasy">مشاری العفاسی</option>
+
+
+<option data-key="abdulbasit"  value="ar.abdulbasitmurattal">عبدالباسط عبدالصمد</option>
+
+<option  data-key="sudais" value="ar.abdurrahmaansudais">عبدالرحمن السدیس</option>
+    <option data-key="minshavi" value="ar.minshawi">محمد صدیق منشاوی</option>
+
+    <option  data-key="mahmood" value="ar.husary">محمود خلیل الحصری</option>
+
+    <option  data-key="huzify" value="ar.hudhaify">علی الحذیفی</option>
+
+</select>
+    
+</div>
+            </div>
+    <div class="surah-selector">
+        <h3 data-key="listofsurahs">فهرست سوره‌ها</h3>
+        <input   id="surahSearch"type="text" data-key="searchsurah"   dir="rtl" placeholder="جستجوی سوره...">
+        <div id="surahList"></div>
+        <select id="surahSelect" hidden></select>
+    </div>
+    </div>
+    <div class="section1">
+        <h2 id="surahName"></h2>
+        <p data-key="Numberofverses" id="ayahcount"></p>
+        <i id="icon-count" class="fa-solid fa-book-open"></i>
+<div class="ayah-audio-row">
+
+    <div class="ayah-content">
+<div class="translation-language">
+    <select id="translationLanguage">
+        <option data-key="farsi" value="fa">فارسی</option>
+        <option data-key="english" value="en">English</option>
+    </select>
+
+    <label for="translationLanguage" data-key="translationcon">: ترجمه</label>
+</div>
+        <div id="ayahs"></div>
+
+        <div class="page-navigation">
+           <button data-key="next"  id="nextPage">صفحه بعدی</button>
+            <span   id="pageNumber">صفحه ۱ از ۶۰۴</span>
+               <button data-key="prev"  id="prevPage">صفحه قبلی</button>
+          
+        </div>
+
+    </div>
+        </div>
+        
+            <div id="translations"></div>
+
+
+        <div class="tafsir-box">
+            <div class="tafsir-logo">
+                <h3 id="تفسیر" data-key="tafsir">تفسیر</h3>
+            </div>
+
+          
+            <select id="tafsirBook">
+    <option value="persian-mokhtasar">
+        تفسیر مختصر
+    </option>
+
+    <option value="fr-tafsir-as-saadi">
+        تفسیر السعدی
+    </option>
+    <option value="en-tafisr-ibn-kathir">Tafsir Ibn Kathir</option>
+<option value="en-al-jalalayn">Tafsir Al-Jalalayn</option>
+
+</select>
+
+            <div id="tafsirContent"></div>
+        </div>
+
+
+        <div class="about-h3">
+    <span id="درباره قرآنکریم" data-key="quranlogo">درباره قرآنکریم</span>
+</div>
+                   
+<div class="about">
+    <img src="image/quranimage.jpg">
+
+
+    <div class="para-about">
+
+        <div data-key="book" class="book-moqhadas">
+             قرآنکریم کتاب مقدس است
+        </div>
+
+    <p data-key="paragraph">
+قرآن کریم، کتاب مقدس مسلمانان و آخرین وحی الهی است که از سوی خداوند متعال بر پیامبر اسلام، حضرت محمد (ص)، نازل شده است. این کتاب آسمانی سرشار از هدایت، رحمت، نور و حکمت است و انسان‌ها را به راه راست، نیکی، عدالت، مهربانی و پرهیز از بدی دعوت می‌کند. قرآن کریم دارای ۱۱۴ سوره است و هر آیه آن پیام ارزشمندی برای زندگی انسان‌ها دارد. تلاوت و تدبر در آیات قرآن باعث آرامش قلب، تقویت ایمان و نزدیک‌تر شدن انسان به خداوند می‌شود. قرآن کریم نه‌تنها کتاب عبادت، بلکه راهنمای زندگی است و به ما می‌آموزد چگونه با دیگران رفتار کنیم و زندگی‌ای سرشار از محبت، صلح و اخلاق نیک داشته باشیم
+
+</p>
+    </div>
+</div>
+
+<header class="contact-header">
+
+    <span id="تماس با ما" data-key="tamas">تماس با ما</span>
+
+    <p data-key="peshnehad">ما مشتاق شنیدن دیدگاه‌ ها و پیشنهاد های شما هستیم.</p>
+
+    <span data-key="khana">خانه / تماس با ما</span>
+
+</header>
+
+
+<section class="contact-section">
+
+    <div class="contact-info">
+
+        <h2 data-key="bama">با ما در ارتباط  باشید</h2>
+
+        <p data-key="website">
+            اگر درباره وب‌سایت قرآن کریم پرسشی دارید،
+            پیشنهاد یا نظری برای بهتر شدن آن دارید،
+            خوشحال می‌شویم با ما در میان بگذارید.
+            دیدگاه‌های ارزشمند شما به ما کمک می‌کند
+            تا خدمات بهتر و مفیدتری ارائه کنیم.
+        </p>
+
+        <div class="info-item">
+
+            <i class="fa-solid fa-book-quran"></i>
+
+            <div>
+                <h3 data-key="karim">قرآن کریم</h3>
+                <span data-key="aramsh">کتاب هدایت، رحمت و آرامش</span>
+            </div>
+
+        </div>
+
+
+        <div class="info-item">
+
+            <i class="fa-solid fa-envelope"></i>
+
+            <div>
+                <h3 data-key="email">ایمیل</h3>
+                <span data-key="dataemail"> ایمیل خود را اینجا وارد کنید</span>
+            </div>
+
+        </div>
+
+
+        <div class="info-item">
+
+            <i class="fa-solid fa-globe"></i>
+
+            <div>
+                <h3 data-key="websitecon">وب ‌سایت</h3>
+                <span data-key="mobile">وب‌سایت قرآن کریم</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="contact-form">
+
+        <h2 data-key="payamecon">پیام خود را برای ما بفرستید</h2>
+
+        <form id="contactForm">
+
+            <label for="name" data-key="name"></label>
+
+            <input
+                type="text"
+                id="name"
+                data-key="namewared"
+                placeholder="نام خود را وارد کنید"
+                required
+            >
+
+
+            <label for="email" data-key="neshani"></label>
+            <input
+                type="email"
+                id="email"
+                data-key="emailwared"
+                placeholder="ایمیل خود را وارد کنید"
+                required
+            >
+
+
+            <label for="subject" data-key="subject"></label>
+
+            <input
+                type="text"
+                id="subject"
+                data-key="subjectwared"
+                placeholder="موضوع پیام خود را بنویسید"
+                required
+            >
+
+
+            <label for="message" data-key="matn"></label>
+
+            <textarea
+                id="message"
+                data-key="messagewared"
+                placeholder="پیام خود را اینجا بنویسید..."
+                rows="5"
+                required
+            ></textarea>
+
+
+            <button type="submit" id="ersalpayam" data-key="ersal">
+                ارسال پیام
+                <i class="fa-solid fa-paper-plane"></i>
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<footer class="contact-footer">
+
+    <p data-key="mahfoz">
+        © ۲۰۲۶ وب‌سایت قرآن کریم؛ تمامی حقوق محفوظ است.
+        <p data-key="madina">
+        طراحی و توسعه توسط : مدینه محمدی</p>
+    </p>
+
+</footer>
+ 
+    </div>
+</div>
+
+    <script src="javascript/java.js"></script>
+</body>
+</html>
+
+
