@@ -29,35 +29,41 @@
     <nav>
         <ul>
             <li>
-                <a href="#خانه">
+                <a href="index.html">
                     <i class="fa-solid fa-house"></i>
-                    <span data-key="home">خانه</span>
+                    <span data-key="home">قرآنکریم</span>
                 </a>
             </li>
 
             <li>
-                <a href="#صوت">
-                    <i class="fa-solid fa-headphones"></i>
-                    <span data-key="audio">صوت</span>
-                </a>
-            </li>
-
-            <li>
-                <a href="#تفسیر">
+              <a href="pages/tafsir.html" id="tafsirMenuLink">
                     <i class="fa-solid fa-circle-info"></i>
                     <span data-key="tafsir">تفسیر</span>
                 </a>
             </li>
+            <li>
+  <a href="pages/surahs.html" id="surahMenuLink">
+    <i class="fa-solid fa-list"></i>
+    <span data-key="listofsurahs">فهرست سوره‌ها</span>
+</a>
+</li>
+          
+            <li>
+    <a href="#" id="showTranslation">
+        <i class="fa-solid fa-book-open"></i>
+        <span data-key="translation">ترجمه</span>
+    </a>
+</li>
 
             <li>
-                <a href="#درباره قرآنکریم">
+           <a href="pages/about.html" id="aboutMenuLink">
                     <i class="fa-solid fa-book-open-reader"></i>
                     <span data-key="quranlogo">درباره قرآنکریم</span>
                 </a>
             </li>
 
             <li>
-                <a href="#تماس با ما">
+              <a href="pages/contact.html" id="contactMenuLink">
                     <i class="fa-solid fa-phone"></i>
                     <span data-key="tamas">تماس با ما</span>
                 </a>
@@ -162,17 +168,18 @@
     </div>
         </div>
         
-            <div id="translations"></div>
+            <div id="translations" style="display : none;"></div>
 
 
-        <div class="tafsir-box">
+
+            <div class="tafsir-box" id="tafsirSection">
             <div class="tafsir-logo">
                 <h3 id="تفسیر" data-key="tafsir">تفسیر</h3>
             </div>
 
           
             <select id="tafsirBook">
-    <option value="persian-mokhtasar">
+    <option value="persian-mokhtasar" id="mokhtasar">
         تفسیر مختصر
     </option>
 
@@ -184,168 +191,136 @@
 
 </select>
 
+<select id="tafsirSurah">
+    <option  data-key="surah" value="">انتخاب سوره</option>
+</select>
+
+<select id="tafsirAyah">
+    <option data-key="ayah" value="">انتخاب آیه</option>
+</select>
+
             <div id="tafsirContent"></div>
         </div>
+    <section id="aboutSection">
 
-
-        <div class="about-h3">
-    <span id="درباره قرآنکریم" data-key="quranlogo">درباره قرآنکریم</span>
-</div>
-                   
-<div class="about">
-    <img src="image/quranimage.jpg">
-
-
-    <div class="para-about">
-
-        <div data-key="book" class="book-moqhadas">
-             قرآنکریم کتاب مقدس است
-        </div>
-
-    <p data-key="paragraph">
-قرآن کریم، کتاب مقدس مسلمانان و آخرین وحی الهی است که از سوی خداوند متعال بر پیامبر اسلام، حضرت محمد (ص)، نازل شده است. این کتاب آسمانی سرشار از هدایت، رحمت، نور و حکمت است و انسان‌ها را به راه راست، نیکی، عدالت، مهربانی و پرهیز از بدی دعوت می‌کند. قرآن کریم دارای ۱۱۴ سوره است و هر آیه آن پیام ارزشمندی برای زندگی انسان‌ها دارد. تلاوت و تدبر در آیات قرآن باعث آرامش قلب، تقویت ایمان و نزدیک‌تر شدن انسان به خداوند می‌شود. قرآن کریم نه‌تنها کتاب عبادت، بلکه راهنمای زندگی است و به ما می‌آموزد چگونه با دیگران رفتار کنیم و زندگی‌ای سرشار از محبت، صلح و اخلاق نیک داشته باشیم
-
-</p>
-    </div>
-</div>
-
-<header class="contact-header">
-
-    <span id="تماس با ما" data-key="tamas">تماس با ما</span>
-
-    <p data-key="peshnehad">ما مشتاق شنیدن دیدگاه‌ ها و پیشنهاد های شما هستیم.</p>
-
-    <span data-key="khana">خانه / تماس با ما</span>
-
-</header>
-
-
-<section class="contact-section">
-
-    <div class="contact-info">
-
-        <h2 data-key="bama">با ما در ارتباط  باشید</h2>
-
-        <p data-key="website">
-            اگر درباره وب‌سایت قرآن کریم پرسشی دارید،
-            پیشنهاد یا نظری برای بهتر شدن آن دارید،
-            خوشحال می‌شویم با ما در میان بگذارید.
-            دیدگاه‌های ارزشمند شما به ما کمک می‌کند
-            تا خدمات بهتر و مفیدتری ارائه کنیم.
-        </p>
-
-        <div class="info-item">
-
-            <i class="fa-solid fa-book-quran"></i>
-
-            <div>
-                <h3 data-key="karim">قرآن کریم</h3>
-                <span data-key="aramsh">کتاب هدایت، رحمت و آرامش</span>
-            </div>
-
-        </div>
-
-
-        <div class="info-item">
-
-            <i class="fa-solid fa-envelope"></i>
-
-            <div>
-                <h3 data-key="email">ایمیل</h3>
-                <span data-key="dataemail"> ایمیل خود را اینجا وارد کنید</span>
-            </div>
-
-        </div>
-
-
-        <div class="info-item">
-
-            <i class="fa-solid fa-globe"></i>
-
-            <div>
-                <h3 data-key="websitecon">وب ‌سایت</h3>
-                <span data-key="mobile">وب‌سایت قرآن کریم</span>
-            </div>
-
-        </div>
-
+    <div class="about-h3">
+        <span data-key="quranlogo">درباره قرآنکریم</span>
     </div>
 
-    <div class="contact-form">
+    <div class="about">
+        <img src="image/quranimage.jpg">
 
-        <h2 data-key="payamecon">پیام خود را برای ما بفرستید</h2>
+        <div class="para-about">
 
-        <form id="contactForm">
+            <div data-key="book" class="book-moqhadas">
+                قرآنکریم کتاب مقدس است
+            </div>
 
-            <label for="name" data-key="name"></label>
+            <p data-key="paragraph">
+               قرآن کریم، کتاب مقدس مسلمانان و آخرین وحی الهی است که از سوی خداوند متعال بر پیامبر اسلام، حضرت محمد (ص)، نازل شده است. این کتاب آسمانی سرشار از هدایت، رحمت، نور و حکمت است و انسان‌ها را به راه راست، نیکی، عدالت، مهربانی و پرهیز از بدی دعوت می‌کند. قرآن کریم دارای ۱۱۴ سوره است و هر آیه آن پیام ارزشمندی برای زندگی انسان‌ها دارد. تلاوت و تدبر در آیات قرآن باعث آرامش قلب، تقویت ایمان و نزدیک‌تر شدن انسان به خداوند می‌شود. قرآن کریم نه‌تنها کتاب عبادت، بلکه راهنمای زندگی است و به ما می‌آموزد چگونه با دیگران رفتار کنیم و زندگی‌ای سرشار از محبت، صلح و اخلاق نیک داشته باشیم
 
-            <input
-                type="text"
-                id="name"
-                data-key="namewared"
-                placeholder="نام خود را وارد کنید"
-                required
-            >
+            </p>
 
-
-            <label for="email" data-key="neshani"></label>
-            <input
-                type="email"
-                id="email"
-                data-key="emailwared"
-                placeholder="ایمیل خود را وارد کنید"
-                required
-            >
-
-
-            <label for="subject" data-key="subject"></label>
-
-            <input
-                type="text"
-                id="subject"
-                data-key="subjectwared"
-                placeholder="موضوع پیام خود را بنویسید"
-                required
-            >
-
-
-            <label for="message" data-key="matn"></label>
-
-            <textarea
-                id="message"
-                data-key="messagewared"
-                placeholder="پیام خود را اینجا بنویسید..."
-                rows="5"
-                required
-            ></textarea>
-
-
-            <button type="submit" id="ersalpayam" data-key="ersal">
-                ارسال پیام
-                <i class="fa-solid fa-paper-plane"></i>
-            </button>
-
-        </form>
-
+        </div>
     </div>
 
 </section>
 
-<footer class="contact-footer">
+<section id="contactSection">
 
-    <p data-key="mahfoz">
-        © ۲۰۲۶ وب‌سایت قرآن کریم؛ تمامی حقوق محفوظ است.
-        <p data-key="madina">
-        طراحی و توسعه توسط : مدینه محمدی</p>
-    </p>
+    <header class="contact-header">
 
-</footer>
- 
-    </div>
-</div>
+        <span data-key="tamas">تماس با ما</span>
 
-    <script src="javascript/java.js"></script>
+        <p data-key="peshnehad">
+            ما مشتاق شنیدن دیدگاه‌ها و پیشنهادهای شما هستیم.
+        </p>
+
+        <span>خانه / تماس با ما</span>
+
+    </header>
+
+    <section class="contact-section">
+
+        <div class="contact-info">
+
+            <h2 data-key="bama">با ما در ارتباط باشید</h2>
+
+            <p data-key="website">
+                اگر درباره وب‌سایت قرآن کریم پرسشی دارید،
+                پیشنهاد یا نظری برای بهتر شدن آن دارید،
+                خوشحال می‌شویم با ما در میان بگذارید.
+            </p>
+
+            <div class="info-item">
+                <i class="fa-solid fa-book-quran"></i>
+                <div>
+                    <h3 data-key="karim">قرآن کریم</h3>
+                    <span data-key="aramsh">کتاب هدایت، رحمت و آرامش</span>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                    <h3 data-key="email">ایمیل</h3>
+                    <span data-key="dataemail">ایمیل خود را اینجا وارد کنید</span>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <i class="fa-solid fa-globe"></i>
+                <div>
+                    <h3 data-key="websitecon">وب‌سایت</h3>
+                    <span data-key="mobile">وب‌سایت قرآن کریم</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="contact-form">
+
+            <h2 data-key="payamecon">پیام خود را برای ما بفرستید</h2>
+
+            <form id="contactForm">
+
+                <label for="name" data-key="name"></label>
+                <input type="text" id="name"
+                    data-key="namewared"
+                    placeholder="نام خود را وارد کنید" required>
+
+                <label for="email" data-key="neshani"></label>
+                <input type="email" id="email"
+                    data-key="emailwared"
+                    placeholder="ایمیل خود را وارد کنید" required>
+
+                <label for="subject" data-key="subject"></label>
+                <input type="text" id="subject"
+                    data-key="subjectwared"
+                    placeholder="موضوع پیام خود را بنویسید" required>
+
+                <label for="message" data-key="matn"></label>
+                <textarea id="message"
+                    data-key="messagewared"
+                    placeholder="پیام خود را اینجا بنویسید..."
+                    rows="5" required></textarea>
+
+                <button type="submit" id="ersalpayam" data-key="ersal">
+                    ارسال پیام
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+</section>
 </body>
+
+<script src="javascript/java.js"></script>
+<script src="javascript/tafsir.js"></script>
 </html>
 
 

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+            <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+          <a  id="index"   href="../index.html"><i class="fa-solid fa-circle-arrow-left"></i></a>
+            <div class="tafsir-box">
+            <div class="tafsir-logo">
+                <h3 id="تفسیر" data-key="tafsir">تفسیر</h3>
+            </div>
+
+          
+          
+<div class="tafsir-selectors">
+
+    <div class="tafsir-select-item">
+        <i class="fa-solid fa-book-open"></i>
+        <select id="tafsirBook">
+            <option data-key="tafsirmokhtasar"  value="persian-mokhtasar">تفسیر مختصر</option>
+            <option data-key="tafsitsadia" value="fr-tafsir-as-saadi">تفسیر السعدی</option>
+            <option data-key="ibnkhatir" value="en-tafisr-ibn-kathir">Tafsir Ibn Kathir</option>
+            <option data-key="jalalayan" value="en-al-jalalayn">Tafsir Al-Jalalayn</option>
+        </select>
+    </div>
+
+    <div class="tafsir-select-item">
+        <i class="fa-solid fa-list"></i>
+        <select id="tafsirSurah">
+            <option data-key="surah" value="">انتخاب سوره</option>
+        </select>
+    </div>
+
+    <div class="tafsir-select-item">
+        <i class="fa-solid fa-bookmark"></i>
+        <select id="tafsirAyah">
+            <option data-key="ayah" value="">انتخاب آیه</option>
+        </select>
+    </div>
+
+</div>
+
+
+            <div id="tafsirContent"></div>
+        </div>
+    <script src="../javascript/java.js"></script>
+</body>
+<script src="../javascript/tafsir.js"></script>
+</html>

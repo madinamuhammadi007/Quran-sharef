@@ -310,6 +310,15 @@ nav ul li a:hover{
     height: 420px;
     object-fit: cover;
 }
+@media (max-width: 768px) {
+    .header {
+        display: none;
+    }
+     .surah-selector {
+        display: none;
+    }
+}
+
 .dark .section{
      background: linear-gradient(135deg, #003B1F, #023817, #003B1F);
 }
@@ -325,6 +334,9 @@ nav ul li a:hover{
     gap: 5px;
     width: 100%;
     min-width: 0;
+}
+#translations{
+    display: none;
 }
 .audio-box{
     inset-inline-start: 15px;
@@ -398,6 +410,7 @@ nav ul li a:hover{
     width: 100%;
     min-width: 0;
     grid-column: 2;
+ 
 }
 
 .dark #volume{
@@ -429,7 +442,7 @@ accent-color: #06432f;
     text-align: center;
     color: #D6A443;
     font-size: 28px;
-    margin: 20px 0;
+    margin: 5px 0;
     padding: 15px;
     font-family: serif;
     border-bottom: 3px solid #ac721b;
@@ -504,6 +517,7 @@ accent-color: #06432f;
     color: #79551d;
     border: 1px solid #d6a13b;
     background: #fffdf7;
+
 }
 
 .translation-box .ayah-number {
@@ -570,7 +584,7 @@ color: #fff;
 
 .surah-selector {
     width: 280px;
-    max-height: calc(735vh - 100px);
+    max-height: calc(550vh - 100px);
     background: #000E1D;
     color: white;
     padding: 20px;
@@ -582,15 +596,25 @@ color: #fff;
     margin-left: 20px;
     position: static;
     align-self: flex-start;
+
+}
+.dark .surah-page{
+    background-color: #002817;
+}
+.dark #surahList{
+    background-color: #002817;
 }
 .dark .surah-selector{
-    background-color: #062D20;
+    background-color: #04130d;
+}
+.dark #fihrest{
+    color: #fff;
+    background-color: #002817;
 }
 .surah-selector h3 {
     color: #fff;
     text-align: center;
-    margin-bottom: 20px;
-    
+    margin-bottom: 40px;
 }
 
 #surahSearch {
@@ -604,10 +628,11 @@ color: #fff;
     background: #000E1D;
     color: #fff;
     text-align: right;
+
 }
 
 .dark #surahSearch{
-    background-color: #062D20;
+    background-color: #002817;
 }
 #surahSearch::placeholder{
     color: #fff;
@@ -617,6 +642,11 @@ color: #fff;
     display: flex;
     flex-direction: column;
     gap: 8px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 40px;
+
+
 }
 .surah-item {
     display: flex;
@@ -782,9 +812,9 @@ html[dir="rtl"] .audio-box {
     }
     
 }
-@media(max-width: 500px){
+@media(max-width: 768px){
 #surahName {
-   padding-left: 100px;
+   padding-left: 200px;
 }
 
 .logo{
@@ -1035,6 +1065,10 @@ font-weight: bold;
 .dark .contact-info{
      background: linear-gradient(135deg, #003B1F, #023817, #003B1F);
 }
+.dark #mokhtasar{
+       color: #000;
+}
+
 .contact-form h2 {
     background-color: #000E1D;
     color: #D6A443;
@@ -1135,28 +1169,9 @@ font-weight: bold;
     text-align: center;
 
 }
-.ayah-box {
-    display: block;
-    width: 100%;
-}
 
-.arabic-ayah {
-    display: block;
-    width: 100%;
-    direction: rtl;
-    text-align: center;
-}
-
-.ayah-translation {
-    display: block;
-    width: 100%;
-    direction: rtl;
-    text-align: right;
-    margin-top: 15px;
-
-}
 #ayahs .arabic-ayah {
-    display: block;
+    display: inline-block;
     width: 100%;
     direction: rtl;
     text-align: center;
@@ -1167,7 +1182,7 @@ font-weight: bold;
 }
 
 #ayahs .ayah-translation {
-    display: block;
+    display: inline-block;
     width: 100%;
     font-size: 18px;
     line-height: 2;
@@ -1180,7 +1195,7 @@ font-weight: bold;
     text-align: center;
 }
 #ayahs .bismillah {
-    display: block;
+    display: inline-block;
     width: 100%;
     text-align: center;
     direction: rtl;
@@ -1193,7 +1208,7 @@ font-weight: bold;
 }
 
 #ayahs .arabic-ayah {
-    display: block;
+    display: inline-block;
     text-align: center;
     direction: rtl;
     line-height: 2.5;
@@ -1212,16 +1227,7 @@ font-weight: bold;
     unicode-bidi: isolate;
     vertical-align: middle;
 }
-#ayahs .bismillah {
-    display: block;
-    width: 100%;
-    direction: rtl;
-    text-align: center;
-    font-size: 30px;
-    line-height: 2.3;
-    margin-bottom: 25px;
-    color: black;
-}
+
 .translation-language {
     display: flex;
     flex-direction: row;
@@ -1229,7 +1235,7 @@ font-weight: bold;
     justify-content: center;
     gap: 15px;
     width: fit-content;
-    margin: 20px auto 30px;
+    margin: 0 auto 15px;
     padding: 15px;
     background: #fff8e9;
     border: 1px solid #d6a13b;
@@ -1516,6 +1522,12 @@ body {
     margin-left: 20px;
     margin-top: 30px;
     margin-bottom: 30px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    border-radius: 20px;
+
 }
 .sidebar {
     display: flex;
@@ -1536,6 +1548,7 @@ body {
     width: 100%;
     margin: 0;
     box-sizing: border-box;
+    padding-left: 10px;
 }
 .section1 {
     grid-column: 2;
@@ -1561,12 +1574,11 @@ body {
 }
 
 #tafsirBook {
-    padding: 13px 10px;
-    margin-bottom: 20px;
-    border: 1px solid #c69b45;
+    padding: 9px 10px;
+    margin-bottom: 15px;
     border-radius: 10px;
-    background: #f8f4e9;
-    color: #10283d;
+    background: transparent;
+    color: #fff;
     font-size: 15px;
     font-family: inherit;
     cursor: pointer;
@@ -1621,13 +1633,16 @@ body.dark #tafsirBook {
     .menu ul li a span {
         display: inline-block;
         margin: 0;
+    } 
+    .surah-selector{
+        flex-direction: column;
     }
 }
 .top{
   
     position: fixed;
-    right: 20px;
-    bottom: 30px;
+    right: 10px;
+    bottom: 10px;
     cursor: pointer;
     display: none;
 }
@@ -1641,4 +1656,278 @@ body.dark #tafsirBook {
 }
 html{
     scroll-behavior: smooth;
+}
+@media (max-width: 768px) {
+
+    .section {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .sidebar {
+        display: contents;
+    }
+
+    .section1 {
+        order: 1;
+    }
+
+    .audio-box {
+        order: 2;
+        width: 90%;
+        max-width: 400px;
+        margin: 10px auto;
+        box-sizing: border-box;
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+
+    .sidebar .surah-selector {
+        display: none;
+    }
+
+}
+@media screen and (max-width: 768px) {
+    #tafsirSection {
+        display: none;
+    }
+}
+@media screen and (max-width: 768px) {
+    #aboutSection {
+        display: none;
+    }
+}
+@media screen and (max-width: 768px) {
+    #contactSection {
+        display: none;
+    }
+}
+
+/* Tafsir section styling */
+
+.tafsir-box {
+    background: #f8f5ed;
+    border: 3px solid #d6a443;
+    border-radius: 16px;
+    padding: 25px;
+    margin: 30px auto;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+}
+
+.tafsir-logo h3 {
+    color: #102b46;
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 22px;
+}
+
+.tafsir-box select {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border: 1px solid #d6a443;
+    border-radius: 9px;
+    background: transparent;
+    color: #102b46;
+    font-size: 15px;
+    cursor: pointer;
+    outline: none;
+    transition: 0.3s;
+}
+
+
+
+#tafsirContent p {
+    background: white;
+    padding: 16px;
+    margin: 12px 0;
+    border-right: 6px solid #d6a443;
+    border-radius: 8px;
+    line-height: 2.2;
+    color: #24384d;
+    font-size: 17px;
+    direction: rtl;
+    text-align: right;
+}
+
+#tafsirContent .ayah-number {
+    color: #b1842f;
+    font-weight: bold;
+    margin-left: 10px;
+}
+#tafsirSurah option{
+    background-color: #102b46;
+    border: 1px solid #fff;
+}
+.dark #tafsirSurah option{
+    background-color: #c0ca9d;
+}
+.tafsir-selectors {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 30px auto;
+}
+
+.tafsir-select-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #102b46;
+    border-radius: 12px;
+    padding: 5px 12px;
+    min-width: 190px;
+    transition: 0.3s;
+    text-align: center;
+    outline: none;
+}
+.dark .tafsir-select-item{
+    background-color: #BCC8AB;
+}
+
+.tafsir-select-item:hover {
+    box-shadow: 0 4px 12px rgba(214, 164, 67, 0.3);
+    transform: translateY(-2px);
+}
+
+.tafsir-select-item i {
+    color: #d6a443;
+    font-size: 17px;
+}
+
+.tafsir-select-item select {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: white;
+    padding: 12px 5px;
+    font-size: 15px;
+    cursor: pointer;
+    font-family: inherit;
+    padding-top: 25px;
+}
+
+
+.tafsir-select-item select option {
+    background: #102b46;
+    color: white;
+    border: 1px solid #fff;
+}
+.dark .tafsir-select-item select option{
+    background-color: #c0ca9d;
+}
+@media(max-width: 768px) {
+    .tafsir-selectors {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .tafsir-select-item {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+#ayahs {
+    display: block;
+    width: 100%;
+    direction: rtl;
+    text-align: justify;
+    padding: 30px 20px;
+    text-align-last: center;
+}
+
+.arabic-line {
+    display: block;
+    width: 100%;
+    direction: rtl;
+    text-align: justify;
+    font-size: 30px;
+    line-height: 2.5;
+    color: #000;
+    margin: 0;
+}
+
+.ayah-unit {
+    display: inline;
+    cursor: pointer;
+}
+
+.ayah-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border: 1px solid #D6A443;
+    border-radius: 50%;
+    color: #A87927;
+    font-size: 15px;
+    
+}
+.ayah-translation {
+    display: block;
+    width: 100%;
+    direction: rtl;
+    text-align: right;
+    font-size: 17px;
+    line-height: 2;
+    color: #555;
+    margin: 8px 0 18px;
+}
+
+#index i{
+     color: #f7f6f5;
+     font-size: 20px;
+     padding-top: 10px;
+     padding-left: 10px;
+}
+#about i{
+       color: #f7f6f5;
+     font-size: 20px;
+     padding-top: 10px;
+     padding-left: 10px;
+}
+#contact i{
+          color: #f7f6f5;
+     font-size: 20px;
+     padding-top: 10px;
+     padding-left: 10px;
+}
+#surah i{
+    position: absolute;
+    left: 10px;
+    color: #f7f6f5;
+     font-size: 20px;
+  padding-top: 10px;
+}
+#fihrest{
+    text-align: center;
+    font-size: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+.section1 {
+    position: relative;
+}
+
+#ayahcount {
+    position: absolute;
+    top: 25px;
+    left: 75px;
+    bottom: auto;
+    margin: 0;
+}
+
+#icon-count {
+    position: absolute;
+    top: 25px;
+    left: 40px;
+    bottom: auto;
+    margin: 0;
 }
