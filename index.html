@@ -92,48 +92,7 @@
     <div class="section">
         <div class="sidebar">
     
-         <div class="audio-box">
-
-                <h3 data-key="ThesoundoftheHolyQuran" id="صوت">صوت قرآنکریم</h3>
-                <audio id="quranAudio" controls></audio>
-
-                <button id="playBtn" class="play-btn">
-                    <i class="fa-solid fa-play"></i>
-                </button>
-
-                <input type="range" id="progress" value="0" min="0">
-
-                <div class="audio-item">
-                    <span id="currentTime">00:00</span>
-                    /
-                    <span id="duration">00:00</span>
-                </div>
-
-                <div class="volume-box">
-                    <i class="fa-solid fa-volume-high"></i>
-                    <input type="range" id="volume" min="0" max="1" step="0.1" value="1">
-                </div>
-                
-<div class="reciter-box">
-    <h3 data-key="selectreciter">انتخاب قاری</h3>
-<select id="reciterSelect">
-
-    <option data-key="alafasy"  value="ar.alafasy">مشاری العفاسی</option>
-
-
-<option data-key="abdulbasit"  value="ar.abdulbasitmurattal">عبدالباسط عبدالصمد</option>
-
-<option  data-key="sudais" value="ar.abdurrahmaansudais">عبدالرحمن السدیس</option>
-    <option data-key="minshavi" value="ar.minshawi">محمد صدیق منشاوی</option>
-
-    <option  data-key="mahmood" value="ar.husary">محمود خلیل الحصری</option>
-
-    <option  data-key="huzify" value="ar.hudhaify">علی الحذیفی</option>
-
-</select>
-    
-</div>
-            </div>
+        
     <div class="surah-selector">
         <h3 data-key="listofsurahs">فهرست سوره‌ها</h3>
         <input   id="surahSearch"type="text" data-key="searchsurah"   dir="rtl" placeholder="جستجوی سوره...">
@@ -164,6 +123,58 @@
                <button data-key="prev"  id="prevPage">صفحه قبلی</button>
           
         </div>
+         <div class="audio-box">
+
+                <h3 data-key="ThesoundoftheHolyQuran" id="صوت">صوت قرآنکریم</h3>
+         
+                <audio id="quranAudio"></audio>
+
+<div class="audio-controls">
+
+    <div class="volume-box">
+        <i class="fa-solid fa-volume-high"></i>
+        <input type="range" id="volume" min="0" max="1" step="0.01">
+    </div>
+
+    <input type="range" id="progress" value="0" min="0">
+    <button id="prevAudio" class="audio-nav-btn">
+    <i class="fa-solid fa-backward-step"></i>
+</button>
+
+    <button id="playBtn" class="play-btn">
+        <i class="fa-solid fa-play"></i>
+    </button>
+    <button id="nextAudio" class="audio-nav-btn">
+    <i class="fa-solid fa-forward-step"></i>
+</button>
+
+    <div class="audio-item">
+        <span id="currentTime">00:00</span>
+        /
+        <span id="duration">00:00</span>
+    </div>
+
+</div>
+<div class="reciter-box">
+    <h3 data-key="selectreciter">انتخاب قاری</h3>
+<select id="reciterSelect">
+
+    <option data-key="alafasy"  value="ar.alafasy">مشاری العفاسی</option>
+
+
+<option data-key="abdulbasit"  value="ar.abdulbasitmurattal">عبدالباسط عبدالصمد</option>
+
+<option  data-key="sudais" value="ar.abdurrahmaansudais">عبدالرحمن السدیس</option>
+    <option data-key="minshavi" value="ar.minshawi">محمد صدیق منشاوی</option>
+
+    <option  data-key="mahmood" value="ar.husary">محمود خلیل الحصری</option>
+
+    <option  data-key="huzify" value="ar.hudhaify">علی الحذیفی</option>
+
+</select>
+    
+</div>
+            </div>
 
     </div>
         </div>

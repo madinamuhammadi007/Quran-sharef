@@ -1051,6 +1051,8 @@ if (reciterSelect) {
 
 
 const playBtn = document.getElementById("playBtn")
+const prevAudio = document.getElementById("prevAudio");
+const nextAudio = document.getElementById("nextAudio");
 const progress = document.getElementById("progress")
 const currentTime = document.getElementById("currentTime")
 const duration = document.getElementById("duration")
@@ -1082,6 +1084,48 @@ if (playBtn && quranAudio) {
 
     });
 
+}
+
+// رفتن به آیه قبلی
+if (prevAudio) {
+    prevAudio.addEventListener("click", function() {
+
+        if (audioPlaylist.length === 0) return;
+
+        currentAudioIndex--;
+
+        if (currentAudioIndex < 0) {
+            currentAudioIndex = audioPlaylist.length - 1;
+        }
+
+        quranAudio.src = audioPlaylist[currentAudioIndex];
+        quranAudio.load();
+
+        quranAudio.play().then(function() {
+            playBtn.innerHTML = '<i class="fa-solid fa-pause"></i>';
+        });
+    });
+}
+
+// رفتن به آیه بعدی
+if (nextAudio) {
+    nextAudio.addEventListener("click", function() {
+
+        if (audioPlaylist.length === 0) return;
+
+        currentAudioIndex++;
+
+        if (currentAudioIndex >= audioPlaylist.length) {
+            currentAudioIndex = 0;
+        }
+
+        quranAudio.src = audioPlaylist[currentAudioIndex];
+        quranAudio.load();
+
+        quranAudio.play().then(function() {
+            playBtn.innerHTML = '<i class="fa-solid fa-pause"></i>';
+        });
+    });
 }
 
 function formatTime(time){
