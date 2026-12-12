@@ -78,14 +78,26 @@ if (languagebtn && languageMenu) {
 
 const translations = {
     fa: {
+        sout: "صوت قرآن کریم",
+audioDescription: "قاری موردنظر خود را انتخاب کنید و به تلاوت قرآن گوش دهید.",
+selectreciter: "انتخاب قاری",
+alafasy: "مشاری العفاسی",
+abdulbasit: "عبدالباسط عبدالصمد",
+sudais: "عبدالرحمن السدیس",
+minshavi: "محمد صدیق منشاوی",
+mahmood: "محمود خلیل الحصری",
+huzify: "علی الحذیفی",
+selectSurahAyah: "انتخاب سوره و آیه",
+selectSurah: "انتخاب سوره",
+selectAyah: "انتخاب آیه",
+selectedSurah: "سوره انتخاب‌شده",
         ayah:"انتخاب آیه",
         surah:"انتخاب سوره",
-        prev:"ضفحه قبلی",
+        prev:"صفحه قبلی",
         next:"صفحه بعدی",
         madina:" طراحی و توسعه توسط : مدینه محمدی",
         mahfoz:" © ۲۰۲۶ وب‌سایت قرآن کریم؛ تمامی حقوق محفوظ است.",
         ersal:"ارسال پیام",
-        messagewared:"پیام خود را اینجا بنویسید ",
         subjectwared:"موضوع پیام خود را بنویسید",
         emailwared:"ایمیل خود را وارد کنید",
         namewared:"نام خود را وارد کنید",
@@ -105,7 +117,7 @@ const translations = {
         book:"قرآنکریم کتاب مقدس است",
         paragraph:"قرآن کریم، کتاب مقدس مسلمانان و آخرین وحی الهی است که از سوی خداوند متعال بر پیامبر اسلام، حضرت محمد (ص)، نازل شده است. این کتاب آسمانی سرشار از هدایت، رحمت، نور و حکمت است و انسان‌ها را به راه راست، نیکی، عدالت، مهربانی و پرهیز از بدی دعوت می‌کند. قرآن کریم دارای ۱۱۴ سوره است و هر آیه آن پیام ارزشمندی برای زندگی انسان‌ها دارد. تلاوت و تدبر در آیات قرآن باعث آرامش قلب، تقویت ایمان و نزدیک‌تر شدن انسان به خداوند می‌شود. قرآن کریم نه‌تنها کتاب عبادت، بلکه راهنمای زندگی است و به ما می‌آموزد چگونه با دیگران رفتار کنیم و زندگی‌ای سرشار از محبت، صلح و اخلاق نیک داشته باشیم. ❤️",
         ThesoundoftheHolyQuran:"صوت قرآنکریم",
-        searchsurah:"جستجوی سوره",
+        searchsurah:"جستجوی سوره...",
         Numberofverses:"تعداد آیات",
         farsi: "فارسی",
         english:"انگلیسی",
@@ -121,8 +133,16 @@ const translations = {
         audio: "صوت" 
     },
         ar: {
+            audioDescription: "اختر القارئ الذي تفضله واستمع إلى تلاوة القرآن الكريم.",
+selectSurahAyah: "اختيار السورة والآية",
+selectSurah: "اختيار السورة",
+selectAyah: "اختيار الآية",
+selectedSurah: "السورة المختارة",
+minshavi: "محمد صديق المنشاوي",
+mahmood: "محمود خليل الحصري",
+huzify: "علي الحذيفي",
             tafsitsadia:"تفسیر السعدی",
-
+            sout:"صوت القرآن الكريم",
             tafsirmokhtasar:"تفسير مختصر",
             ayah:"اختيار الآية",
             surah:"اختيار سورة",
@@ -132,8 +152,7 @@ const translations = {
             translationcon:"الترجمة",
             english:"انجلیزی",
             farsi:"الفارسیه",
-            messagewared:"اكتب رسالتك هنا",
-            subjectwared:"اكتب موضوع رسالتك",
+        
             emailwared:"أدخل بريدك الإلكتروني",
             namewared:"أدخل اسمك الكامل",
             mahfoz:"© موقع القرآن الكريم. جميع الحقوق محفوظة.",
@@ -154,7 +173,7 @@ const translations = {
             book:"القرآن الكريم هو الكتاب المقدس.",
             paragraph:"القرآن الكريم هو الكتاب المقدس للمسلمين، وهو آخر كتاب أنزله الله تعالى على نبيه محمد ﷺ. هذا الكتاب العظيم مليء بالهداية والرحمة والنور والحكمة، ويدعو الإنسان إلى طريق الحق والخير والعدل والمحبة والابتعاد عن الشر. يتكوّن القرآن الكريم من 114 سورة، وتحمل كل آية منه معاني عظيمة ورسائل قيّمة للإنسانية. إن تلاوة القرآن الكريم والتدبّر في آياته تمنح القلب الطمأنينة، وتقوّي الإيمان، وتقرّب الإنسان من الله تعالى. فالقرآن الكريم ليس كتاباً للعبادة فقط، بل هو أيضاً منهج متكامل للحياة، يعلّمنا كيف نتعامل مع الآخرين بالمحبة والاحترام والرحمة والأخلاق الحسنة، وكيف نعيش حياة مليئة بالسلام والخير.",
         ThesoundoftheHolyQuran:"صوت القرآن الكريم",
-        searchsurah:"بحث سورة",
+        searchsurah:"بحث سورة...",
                   Numberofverses:"عدد الآيات",
                farsi: "الفارسیه",
         english:"إنجليزي",
@@ -175,6 +194,13 @@ huzify:"علی الحذیفی",
        
     },
         en: {
+            audioDescription: "Choose your favorite reciter and listen to the Holy Quran.",
+selectSurahAyah: "Select Surah and Ayah",
+selectSurah: "Select Surah",
+selectAyah: "Select Ayah",
+selectedSurah: "Selected Surah",
+            sout:"The sound of the Holy Quran",
+
             tafsitsadia:"Tafsir sadia",
                 tafsirmokhtasar:"Tafsir mokhtasar",
             ayah:"verse selection",
@@ -185,7 +211,6 @@ huzify:"علی الحذیفی",
             translationcon:"Translation",
             farsi:"Farsi",
             english:"English",
-            messagewared:"Enter your Message",
             subjectwared:"Enter your Subject",
             emailwared:"Enter your Email",
             namewared:"Enter your Name",
@@ -207,7 +232,7 @@ huzify:"علی الحذیفی",
             book:"The Holy Quran is the Holy Book.",
             paragraph:"The Holy Quran is the sacred book of Muslims and the final revelation from Allah, sent to Prophet Muhammad (peace be upon him). This holy book is full of guidance, mercy, light, and wisdom. It teaches people to follow the right path, do good deeds, practice justice, show kindness, and avoid evil. The Holy Quran contains 114 Surahs, and every verse carries a valuable message for humanity. Reciting and reflecting on the verses of the Quran brings peace to the heart, strengthens faith, and brings people closer to Allah. The Quran is not only a book of worship but also a complete guide for life. It teaches us how to treat others with love, respect, kindness, and good manners, and how to live a peaceful and meaningful life. ❤️",
         ThesoundoftheHolyQuran:"The sound of the Holy Quran",
-        searchsurah:"...Surah Search",
+        searchsurah:"Surah Search...",
                   Numberofverses:"Number of verses",
                farsi: "Farsi",
         english:"English",
@@ -233,6 +258,17 @@ function applyLanguage(lang) {
 
     currentLanguage = lang;
 
+    const surahSearch = document.getElementById("surahSearch");
+
+if (surahSearch) {
+    if (lang === "en") {
+        surahSearch.dir = "ltr";
+        surahSearch.style.textAlign = "left";
+    } else {
+        surahSearch.dir = "rtl";
+        surahSearch.style.textAlign = "right";
+    }
+}
     document.querySelectorAll("[data-key]").forEach(function(element) {
 
         const key = element.getAttribute("data-key");
@@ -248,9 +284,11 @@ function applyLanguage(lang) {
         }
 
     });
+document.documentElement.lang = lang;
+document.documentElement.setAttribute("dir", "ltr");
+document.body.setAttribute("dir", "ltr");
 
-    document.documentElement.lang = lang;
-    document.documentElement.dir = lang === "en" ? "ltr" : "rtl";
+
 
     if (surahName && surahSelect) {
         surahName.textContent = getSurahDisplayName(surahSelect.value || 1);
@@ -316,8 +354,28 @@ let currentPage = 1;
 let totalPages = 0;
 let allAyahs = [];
 let quranPages = [];
-const ayahsPerPage = 15;
 
+
+async function getMushafPage(page) {
+
+    const pageText = String(page).padStart(3, "0");
+
+    const response = await fetch(
+        `https://raw.githubusercontent.com/zonetecde/mushaf-layout/refs/heads/main/mushaf/page-${pageText}.json`
+    );
+
+    if (!response.ok) {
+        throw new Error("دریافت صفحه قرآن ناموفق بود");
+    }
+
+    return await response.json();
+}
+
+getMushafPage(1).then(function(data) {
+    console.log(JSON.stringify(data, null, 2));
+}).catch(function(error) {
+    console.log(JSON.stringify(data, null, 2));
+});
 const prevPage = document.getElementById("prevPage");
 const nextPage = document.getElementById("nextPage");
 const pageNumber = document.getElementById("pageNumber");
@@ -330,6 +388,10 @@ if (prevPage) {
     });
 }
 
+
+
+
+
 if (nextPage) {
     nextPage.addEventListener("click", function() {
         if (currentPage < totalPages) {
@@ -340,60 +402,28 @@ if (nextPage) {
 
 async function loadQuranPage(page) {
 
-    if (allAyahs.length === 0) {
+totalPages = 604;
 
-        const response = await fetch(
-            "https://api.alquran.cloud/v1/quran/quran-uthmani"
-        );
+const mushafPage = await getMushafPage(page);
 
-        const result = await response.json();
-
-        allAyahs = result.data.surahs.flatMap(function(surah) {
-
-            return surah.ayahs.map(function(ayah) {
-                return {
-                    ...ayah,
-                    surah: { number: surah.number }
-                };
-            });
-
-        });
-quranPages = [];
-
-let currentSurah = [];
-let surahNumber = 1;
-
-allAyahs.forEach(function(ayah) {
-
-    if (ayah.surah.number !== surahNumber) {
-
-        for (let i = 0; i < currentSurah.length; i += ayahsPerPage) {
-            quranPages.push(currentSurah.slice(i, i + ayahsPerPage));
-        }
-
-        currentSurah = [];
-        surahNumber = ayah.surah.number;
-    }
-
-    currentSurah.push(ayah);
-
+if (!mushafPage || !mushafPage.lines) {
+    console.log("صفحه قرآن پیدا نشد!");
+    return;
+}
+const firstTextLine = mushafPage.lines.find(function(line) {
+    return line.type === "text";
 });
 
-for (let i = 0; i < currentSurah.length; i += ayahsPerPage) {
-    quranPages.push(currentSurah.slice(i, i + ayahsPerPage));
-}
-
-totalPages = quranPages.length;
-      
-    }
-
- const pageAyahs = quranPages[page - 1] || [];
- if (pageAyahs.length === 0) {
-    console.log("صفحه پیدا نشد!");
+if (!firstTextLine) {
+    console.log("متن صفحه پیدا نشد!");
     return;
 }
 
-    const currentSurahNumber = pageAyahs[0].surah.number;
+const currentSurahNumber = Number(
+    firstTextLine.words[0].location.split(":")[0]
+);
+
+
     surahSelect.value = currentSurahNumber;
 
 surahName.textContent = getSurahDisplayName(currentSurahNumber);
@@ -412,17 +442,7 @@ ayahcount.textContent =
     translationBox.innerHTML = "";
 
     translationBox.style.display = translationVisible ? "block" : "none";
-if (
-    pageAyahs[0].numberInSurah === 1 &&
-    currentSurahNumber !== 1 &&
-    currentSurahNumber !== 9
-) {
-    const bismillah = document.createElement("p");
-    bismillah.className = "bismillah";
-    bismillah.textContent = "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ";
 
-    ayahs.appendChild(bismillah);
-}
     const translationEdition = translationLanguage.value === "fa"
     ? "fa.fooladvand"
     : "en.sahih";
@@ -433,60 +453,98 @@ if (
 
 const translationData = await translationResponse.json();
 
+mushafPage.lines.forEach(function(line) {
 
-const arabicLine = document.createElement("p");
-arabicLine.className = "arabic-line";
+    
+    // عنوان سوره
+    if (line.type === "surah-header") {
 
-for (let ayah of pageAyahs) {
+        const heading = document.createElement("div");
+        heading.className = "mushaf-surah-header";
+        heading.textContent = line.text;
 
-    const translatedAyah =
-        translationData.data.ayahs[ayah.numberInSurah - 1];
-
-    let ayahText = ayah.text;
-
-    if (
-        ayah.numberInSurah === 1 &&
-        currentSurahNumber !== 1 &&
-        currentSurahNumber !== 9
-    ) {
-        ayahText = ayahText.trim().split(/\s+/).slice(4).join(" ");
+        ayahs.appendChild(heading);
+        return;
     }
 
-    const ayahSpan = document.createElement("span");
-    ayahSpan.className = "ayah-unit";
+    // بسم الله
+    if (line.type === "basmala") {
 
-    ayahSpan.addEventListener("click", function() {
-        playSurahAudio(currentSurahNumber, ayah.numberInSurah);
+        const basmala = document.createElement("div");
+        basmala.className = "mushaf-basmala";
+        basmala.textContent =
+            "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ";
+
+        ayahs.appendChild(basmala);
+        return;
+    }
+
+    // خط‌های آیات
+    if (line.type === "text") {
+
+        const row = document.createElement("div");
+        row.className = "mushaf-line";
+        row.dir = "rtl";
+
+        line.words.forEach(function(wordData, index) {
+
+            const parts = wordData.location.split(":");
+
+
+            const surahNumber = Number(parts[0]);
+            const ayahNumber = Number(parts[1]);
+
+    const word = document.createElement("span");
+word.className = "mushaf-word";
+
+const wordParts = wordData.word.match(/^(.*?)(?:\s+([٠-٩]+))?$/);
+
+word.textContent = wordParts[1];
+
+if (wordParts[2]) {
+
+const ayahNumber = document.createElement("span");
+ayahNumber.className = "mushaf-ayah-number";
+
+const numberText = document.createElement("span");
+numberText.className = "mushaf-number-text";
+numberText.textContent = wordParts[2];
+
+ayahNumber.appendChild(numberText);
+word.appendChild(ayahNumber);
+}
+            word.addEventListener("click", function() {
+                playSurahAudio(surahNumber, ayahNumber);
+            });
+
+            row.appendChild(word);
+            const isLastWord = wordParts[2] !== undefined;
+
+if (isLastWord) {
+
+    const translation = document.createElement("div");
+    translation.className = "ayah-translation";
+    translation.style.display = translationVisible ? "block" : "none";
+
+    const translatedAyah = translationData.data.ayahs.find(function(item) {
+        return item.numberInSurah === ayahNumber;
     });
 
-    ayahSpan.appendChild(
-        document.createTextNode(ayahText + " ")
-    );
-
-    const number = document.createElement("span");
-    number.className = "ayah-number";
-    number.textContent = ayah.numberInSurah;
-
-    ayahSpan.appendChild(number);
-
-    arabicLine.appendChild(ayahSpan);
-    arabicLine.appendChild(document.createTextNode(" "));
-
-    const translation = document.createElement("p");
-
-translation.className = "ayah-translation";
-
-translation.style.display = translationVisible ? "block" : "none";
-
-translation.textContent =
-    ayah.numberInSurah + ". " + translatedAyah.text;
-
-ayahSpan.appendChild(translation);
+    if (translatedAyah) {
+        translation.textContent = translatedAyah.text;
+        row.appendChild(translation);
+    }
 }
 
-ayahs.appendChild(arabicLine);
+            if (index < line.words.length - 1) {
+                row.appendChild(document.createTextNode(" "));
+            }
+        });
 
+        ayahs.appendChild(row);
+    }
 
+});
 currentPage = page;
 pageNumber.textContent = `صفحه ${page} از ${totalPages}`;
 }
@@ -751,7 +809,7 @@ async function getAyahs(surahNumber) {
     number.textContent = ayah.numberInSurah;
 
     p.appendChild(number);
-    p.appendChild(document.createTextNode(" " + ayah.text));
+  p.appendChild(document.createTextNode(" " + ayah.text));
 
     ayahs.appendChild(p);
 });
@@ -806,10 +864,9 @@ function getSurahDisplayName(number) {
 }
 
 function renderSurahList() {
-
-    const selectedSurah = surahSelect
-        ? surahSelect.value || "1"
-        : "1";
+const selectedSurah = surahSelect
+    ? (new URLSearchParams(window.location.search).get("surah") || surahSelect.value || "1")
+    : "1";
 
     if (surahList) {
         surahList.innerHTML = "";
@@ -867,9 +924,7 @@ function renderSurahList() {
 renderSurahList();
 applyLanguage(currentLanguage);
 
-if (surahSelect) {
-    surahSelect.value = 1;
-}
+
 
 const surahSearch = document.getElementById("surahSearch");
 
@@ -900,36 +955,36 @@ if (translationLanguage) {
     });
 }
 
+
 if (ayahs) {
 
-    loadQuranPage(1).then(function() {
+    if (selectedSurah) {
 
-        if (selectedSurah) {
+        selectSurah(Number(selectedSurah)).then(function() {
 
-            const pageIndex = quranPages.findIndex(function(page) {
+            window.history.replaceState(
+                null,
+                "",
+                window.location.pathname
+            );
 
-                return page.some(function(ayah) {
-                    return ayah.surah.number === Number(selectedSurah);
-                });
+        });
 
-            });
+    } else {
 
-            if (pageIndex !== -1) {
-                loadQuranPage(pageIndex + 1);
-            }
-
-            playSurahAudio(selectedSurah);
-
-        } else {
+        loadQuranPage(1).then(function() {
 
             playSurahAudio(1);
 
-        }
+        }).catch(function(error) {
 
-    });
+            console.log("Quran loading error:", error);
+
+        });
+
+    }
 
 }
-
 
 async function getTafsir(language, surahNumber, ayahCount) {
 
@@ -1195,24 +1250,29 @@ if (quranAudio) {
 
 }
 
-
-function selectSurah(surahNumber) {
+async function selectSurah(surahNumber) {
 
     surahSelect.value = surahNumber;
 
-    const pageIndex = quranPages.findIndex(function(page) {
+    try {
 
-        return page.some(function(ayah) {
-            return ayah.surah.number === Number(surahNumber);
-        });
+        const response = await fetch(
+            `https://api.alquran.cloud/v1/surah/${surahNumber}`
+        );
 
-    });
+        const result = await response.json();
 
-    if (pageIndex !== -1) {
-        loadQuranPage(pageIndex + 1);
+        const firstAyahPage = result.data.ayahs[0].page;
+
+        await loadQuranPage(firstAyahPage);
+
+        playSurahAudio(surahNumber);
+
+    } catch (error) {
+
+  console.log("Surah Error:", error);
+
     }
-
-    playSurahAudio(surahNumber);
 }
 
 let translationVisible = false;

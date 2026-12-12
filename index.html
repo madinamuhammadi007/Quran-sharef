@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fa" dir="rtl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -13,20 +13,29 @@
           <i class="fa-solid fa-bars"></i>
         </div>
          <div class="controls">
-    <div class="icon-moon">🌙</div>
-    <div class="language-box">
-        <button class="langu" id="languagebtn">
-        </button>
-        <div class="language-menu" id="languageMenu">
-            <button data-lang = "fa" id="farsi">فارسی</button>
-            <button data-lang = "ar" id="arabia">العربیه</button>
-            <button data-lang= "en" id="English">English</button>
-        </div>
+
+    <div class="icon-moon">
+        <i class="fa-solid fa-moon"></i>
     </div>
+
+    <div class="language-box">
+
+        <button class="langu" id="languagebtn">فارسی</button>
+
+        <div class="language-menu" id="languageMenu">
+
+            <button data-lang="fa">فارسی</button>
+            <button data-lang="ar">العربية</button>
+            <button data-lang="en">English</button>
+
+        </div>
+
+    </div>
+
 </div>
 
 <div class="menu">
-    <nav>
+    <nav dir="rtl">
         <ul>
             <li>
                 <a href="index.html">
@@ -68,6 +77,14 @@
                     <span data-key="tamas">تماس با ما</span>
                 </a>
             </li>
+ 
+            <li>
+   <a href="pages/audio.html" id="audioMenuLink">
+    <i class="fa-solid fa-headphones"></i>
+    <span data-key="audio">صوت قرآن کریم</span>
+</a>
+</li>
+            
         </ul>
     </nav>
 </div>
@@ -95,15 +112,13 @@
         
     <div class="surah-selector">
         <h3 data-key="listofsurahs">فهرست سوره‌ها</h3>
-        <input   id="surahSearch"type="text" data-key="searchsurah"   dir="rtl" placeholder="جستجوی سوره...">
+        <input   id="surahSearch" dir="auto"  placeholder="جستجوی سوره"  data-key="searchsurah">
         <div id="surahList"></div>
         <select id="surahSelect" hidden></select>
     </div>
     </div>
-    <div class="section1">
-        <h2 id="surahName"></h2>
-        <p data-key="Numberofverses" id="ayahcount"></p>
-        <i id="icon-count" class="fa-solid fa-book-open"></i>
+         
+ 
 <div class="ayah-audio-row">
 
     <div class="ayah-content">
@@ -115,12 +130,19 @@
 
     <label for="translationLanguage" data-key="translationcon">: ترجمه</label>
 </div>
+       <p data-key="Numberofverses" id="ayahcount"></p>
+        <i id="icon-count" class="fa-solid fa-book-open"></i>
+          <h2 id="surahName"></h2>
         <div id="ayahs"></div>
 
         <div class="page-navigation">
            <button data-key="next"  id="nextPage">صفحه بعدی</button>
+
+
             <span   id="pageNumber">صفحه ۱ از ۶۰۴</span>
                <button data-key="prev"  id="prevPage">صفحه قبلی</button>
+
+
           
         </div>
          <div class="audio-box">
@@ -128,6 +150,7 @@
                 <h3 data-key="ThesoundoftheHolyQuran" id="صوت">صوت قرآنکریم</h3>
          
                 <audio id="quranAudio"></audio>
+
 
 <div class="audio-controls">
 
@@ -178,6 +201,7 @@
 
     </div>
         </div>
+          </div> 
         
             <div id="translations" style="display : none;"></div>
 
@@ -188,27 +212,41 @@
                 <h3 id="تفسیر" data-key="tafsir">تفسیر</h3>
             </div>
 
-          
-            <select id="tafsirBook">
-    <option value="persian-mokhtasar" id="mokhtasar">
-        تفسیر مختصر
-    </option>
+<div class="tafsir-selectors">
 
-    <option value="fr-tafsir-as-saadi">
-        تفسیر السعدی
-    </option>
-    <option value="en-tafisr-ibn-kathir">Tafsir Ibn Kathir</option>
-<option value="en-al-jalalayn">Tafsir Al-Jalalayn</option>
+    <div class="tafsir-select-item">
+        <i class="fa-solid fa-book-open"></i>
+        <select id="tafsirBook">
+            <option value="persian-mokhtasar" id="mokhtasar">
+                تفسیر مختصر
+            </option>
+            <option value="fr-tafsir-as-saadi">
+                تفسیر السعدی
+            </option>
+            <option value="en-tafisr-ibn-kathir">
+                Tafsir Ibn Kathir
+            </option>
+            <option value="en-al-jalalayn">
+                Tafsir Al-Jalalayn
+            </option>
+        </select>
+    </div>
 
-</select>
+    <div class="tafsir-select-item">
+        <i class="fa-solid fa-list"></i>
+        <select id="tafsirSurah">
+            <option data-key="surah" value="">انتخاب سوره</option>
+        </select>
+    </div>
 
-<select id="tafsirSurah">
-    <option  data-key="surah" value="">انتخاب سوره</option>
-</select>
+    <div class="tafsir-select-item">
+        <i class="fa-solid fa-bookmark"></i>
+        <select id="tafsirAyah">
+            <option data-key="ayah" value="">انتخاب آیه</option>
+        </select>
+    </div>
 
-<select id="tafsirAyah">
-    <option data-key="ayah" value="">انتخاب آیه</option>
-</select>
+</div>
 
             <div id="tafsirContent"></div>
         </div>
@@ -298,23 +336,26 @@
                 <label for="name" data-key="name"></label>
                 <input type="text" id="name"
                     data-key="namewared"
-                    placeholder="نام خود را وارد کنید" required>
+                    placeholder="نام خود را وارد کنید" required
+                    dir="auto">
 
                 <label for="email" data-key="neshani"></label>
                 <input type="email" id="email"
                     data-key="emailwared"
-                    placeholder="ایمیل خود را وارد کنید" required>
+                    placeholder="ایمیل خود را وارد کنید" required
+                    dir="auto">
 
                 <label for="subject" data-key="subject"></label>
                 <input type="text" id="subject"
                     data-key="subjectwared"
-                    placeholder="موضوع پیام خود را بنویسید" required>
+                    placeholder="موضوع پیام خود را بنویسید" required
+                    dir="auto">
 
                 <label for="message" data-key="matn"></label>
                 <textarea id="message"
                     data-key="messagewared"
-                    placeholder="پیام خود را اینجا بنویسید..."
-                    rows="5" required></textarea>
+                    rows="5" required
+                    ></textarea>
 
                 <button type="submit" id="ersalpayam" data-key="ersal">
                     ارسال پیام

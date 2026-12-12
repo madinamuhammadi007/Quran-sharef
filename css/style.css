@@ -1,4 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Amiri+Quran&display=swap');
+
 *{
     margin: 0;
     padding: 0;
@@ -36,6 +38,7 @@ nav ul li{
     display: inline-block;
     margin-top: 25px;
     padding: 8px;
+    font-size: 12px;
 }
 
 nav ul li a{
@@ -78,9 +81,7 @@ nav ul li a:hover{
     padding: 5px 15px;
     border-radius: 20px;
 }
-.language-box{
-    position: relative;
-}
+
 .language-menu{
     display: none;
     flex-direction: column;
@@ -93,6 +94,20 @@ nav ul li a:hover{
     border-radius: 10px;
     overflow: hidden;
     z-index: 1000;
+}
+.language-menu button{
+    background-color: #000E1D;
+    padding: 10px;
+    color: #fff;
+}
+body.dark .language-box button{
+    background-color: #023817;
+}
+body.dark .language-menu button:hover{
+    background-color: #b1842f;
+}
+.language-menu button:hover{
+    background-color: #A87927;
 }
 .dark .language-menu{
     background-color: #062D20;
@@ -116,6 +131,7 @@ nav ul li a:hover{
     padding: 12px;
     cursor: pointer;
 }
+
 .language-menu #English{
      background: transparent;
     color: white;
@@ -320,7 +336,11 @@ nav ul li a:hover{
     .logo{
         display: none;
     }
+    .audio-box {
+    display: none;
 }
+}
+
 
 .dark .section{
      background: linear-gradient(135deg, #003B1F, #023817, #003B1F);
@@ -354,6 +374,7 @@ nav ul li a:hover{
     box-shadow: 0 3px 10px rgba(0,0,0,0.15);
    padding-top: 30px;
 }
+
 .audio-box h3{
         color: #654515;
         margin-bottom: 10px;
@@ -448,36 +469,19 @@ accent-color: #06432f;
     font-size: 28px;
     margin: 5px 0;
     padding: 15px;
-    font-family: serif;
-    border-bottom: 3px solid #ac721b;
-}
+    font-family: serif;}
 #ayahs{
     direction: rtl;
     text-align: center;
     padding: 10px;
     font-size: 30px;
-    border: 1px solid gray;
     margin-right: 200px;
     border-radius: 20px;
     box-shadow: 0 3px 10px rgba(0,0,0,0.15);
-    margin-left: 20px;
+
     background-color: #FFF8E9;
 }
-#ayahcount {
-    margin-right: 50px;
-    position: relative;
-    bottom: 60px;
-    font-weight: bold;
-    color: #ae7219;
-    margin-left: 50px;
-}
-#icon-count {
-    margin-right: 20px;
-    position: relative;
-    bottom: 80px;
-    color: #ae7219;
-    margin-left: 25px;
-}
+
 .translation-box{
     direction: rtl;
     text-align: center;
@@ -552,15 +556,16 @@ accent-color: #06432f;
     border: 1px solid gray;
     border-radius: 20px;
     box-shadow: 0 3px 10px rgba(0,0,0,0.15);
-    margin-left: 20px;
-    margin-top: 20px;
+    margin-left: 40px;
+    margin-top: 40px;
     background-color: #E4E8D5;
     padding-bottom: 30px;
-    margin-right: 20px;
     padding-right: 20px;
     padding-left: 20px;
     color: black;
 padding: 20px;
+padding-top: 50px;
+
 }
 .tafsir-box p{
     font-size: 15px;
@@ -588,7 +593,7 @@ color: #fff;
 
 .surah-selector {
     width: 280px;
-    max-height: calc(550vh - 100px);
+    height: 700px;
     background: #000E1D;
     color: white;
     padding: 20px;
@@ -603,17 +608,17 @@ color: #fff;
 
 }
 .dark .surah-page{
-    background-color: #002817;
+    background-color: #003B1F;
 }
 .dark #surahList{
-    background-color: #002817;
+    background-color: #003B1F;
 }
 .dark .surah-selector{
-    background-color: #04130d;
+    background-color: #003B1F;
 }
 .dark #fihrest{
     color: #fff;
-    background-color: #002817;
+    background-color: #003B1F;
 }
 .surah-selector h3 {
     color: #fff;
@@ -797,6 +802,7 @@ html[dir="rtl"] .audio-box {
     box-sizing: border-box;
     margin: 15px auto;
     padding: 15px;
+  
 }
 
   #surahName {
@@ -817,9 +823,6 @@ html[dir="rtl"] .audio-box {
     
 }
 @media(max-width: 768px){
-#surahName {
-   padding-left: 200px;
-}
 
 .logo{
     padding-left: 150px;
@@ -920,7 +923,6 @@ cursor: pointer;
     display: flex;
     flex-direction: column;
     background-color: #FFF8E9;
-    border: 1px solid gray;
     border-radius: 20px;
     box-shadow: 0 3px 10px rgba(0,0,0,0.15);
 
@@ -1211,7 +1213,12 @@ font-weight: bold;
     border-bottom: 1px solid #ddd;
     padding-bottom: 15px;
 }
-
+#duration{
+    color: #fff;
+}
+#currentTime{
+    color: #fff;
+}
 #ayahs .arabic-ayah {
     display: inline-block;
     text-align: center;
@@ -1523,8 +1530,7 @@ body {
     grid-template-columns: 280px minmax(0, 1fr);
     align-items: start;
     gap: 15px;
-    margin-right: 20px;
-    margin-left: 20px;
+
     
     margin-bottom: 30px;
     padding-bottom: 20px;
@@ -1579,13 +1585,17 @@ body {
     padding: 9px 10px;
     margin-bottom: 15px;
     border-radius: 10px;
-    background: transparent;
+    background: #000E1D;
     color: #fff;
     font-size: 15px;
     font-family: inherit;
     cursor: pointer;
     outline: none;
-    margin-top: 20px;
+  
+}
+.dark #tafsirBook{
+    color: black;
+    background-color: #002817;
 }
 
 
@@ -1601,6 +1611,7 @@ body.dark #tafsirBook {
     .tafsir-box {
         padding: 15px;
         margin-top: 18px;
+        
     }
 
 
@@ -1714,8 +1725,10 @@ html{
     border: 3px solid #d6a443;
     border-radius: 16px;
     padding: 25px;
-    margin: 30px auto;
+    margin: 50px auto;
     box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+    margin-right: 10px;
+    margin-left: 10px;
 }
 
 .tafsir-logo h3 {
@@ -1766,74 +1779,78 @@ html{
 .dark #tafsirSurah option{
     background-color: #c0ca9d;
 }
+
+/* طراحی انتخاب‌گرهای صفحه تفسیر */
+
 .tafsir-selectors {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 15px;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    width: 95%;
+    max-width: 1200px;
     margin: 30px auto;
 }
 
 .tafsir-select-item {
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 12px;
+    min-width: 0;
+    height: 65px;
+    padding: 10px 15px;
     background: #102b46;
-    border-radius: 12px;
-    padding: 5px 12px;
-    min-width: 190px;
+    border: 1px solid #D6A443;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
     transition: 0.3s;
-    text-align: center;
-    outline: none;
 }
-.dark .tafsir-select-item{
-    background-color: #BCC8AB;
+.dark .tafsir-select-item {
+    background-color: #002817;
 }
-
 .tafsir-select-item:hover {
-    box-shadow: 0 4px 12px rgba(214, 164, 67, 0.3);
-    transform: translateY(-2px);
+    background: #173c5c;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(214,164,67,0.25);
 }
 
 .tafsir-select-item i {
-    color: #d6a443;
-    font-size: 17px;
+    color: #E5B957;
+    font-size: 22px;
+    flex-shrink: 0;
 }
 
-.tafsir-select-item select {
+.tafsir-select-item select,
+.tafsir-select-item #tafsirBook,
+.tafsir-select-item #tafsirSurah,
+.tafsir-select-item #tafsirAyah {
+    flex: 1;
+    min-width: 0;
     width: 100%;
+    height: 100%;
+    padding: 8px;
+    margin: 0;
     border: none;
     outline: none;
     background: transparent;
     color: white;
-    padding: 12px 5px;
+    font-family: inherit;
     font-size: 15px;
     cursor: pointer;
-    font-family: inherit;
-    padding-top: 25px;
+    direction: rtl;
+    text-align: right;
 }
-
 
 .tafsir-select-item select option {
     background: #102b46;
     color: white;
-    border: 1px solid #fff;
 }
-.dark .tafsir-select-item select option{
-    background-color: #c0ca9d;
-}
-@media(max-width: 768px) {
-    .tafsir-selectors {
-        flex-direction: column;
-        align-items: stretch;
-    }
 
-    .tafsir-select-item {
-        width: 100%;
-        box-sizing: border-box;
+@media (max-width: 768px) {
+    .tafsir-selectors {
+        grid-template-columns: 1fr;
     }
 }
+
 
 #ayahs {
     display: block;
@@ -1884,22 +1901,26 @@ html{
 }
 
 #index i{
-     color: #f7f6f5;
+       color: #f7f6f5;
      font-size: 20px;
-     padding-top: 10px;
-     padding-left: 10px;
+     position: absolute;
+     left: 10px;
+     margin-bottom: 20px;
+     top: 20px;
 }
 #about i{
        color: #f7f6f5;
      font-size: 20px;
-     padding-top: 10px;
-     padding-left: 10px;
+     position: absolute;
+     left: 10px;
+     top: 10px;
 }
 #contact i{
           color: #f7f6f5;
      font-size: 20px;
-     padding-top: 10px;
-     padding-left: 10px;
+  position: absolute;
+  left: 10px;
+  top: 20px;
 }
 #surah i{
     position: absolute;
@@ -1924,6 +1945,7 @@ html{
     left: 75px;
     bottom: auto;
     margin: 0;
+    display: none;
 }
 
 #icon-count {
@@ -1932,41 +1954,34 @@ html{
     left: 40px;
     bottom: auto;
     margin: 0;
+    display: none;
 }
+
 /* Responsive Quran Ayahs for Mobile */
 @media screen and (max-width: 600px) {
 
     .arabic-line {
-        display: flex;
-        flex-direction: column;
-        align-items: stretch;
+        display: block;
         width: 100%;
-        gap: 15px;
+        text-align: justify;
+        text-align-last: center;
+        direction: rtl;
+        font-size: 25px;
+        line-height: 2.5;
         padding: 10px;
         box-sizing: border-box;
     }
 
     .ayah-unit {
-        display: block;
-        width: 100%;
-        box-sizing: border-box;
-        text-align: right;
-        line-height: 2.5;
-        font-size: 25px;
-        overflow-wrap: break-word;
-    }
-
-    .ayah-translation {
-        width: 100%;
-        box-sizing: border-box;
-        font-size: 15px;
-        line-height: 2;
-        overflow-wrap: break-word;
+        display: inline;
+        width: auto;
+        text-align: inherit;
+        font-size: inherit;
+        line-height: inherit;
+        overflow-wrap: normal;
     }
 
 }
-
-/* هماهنگ‌سازی بخش صوت و آیات */
 
 /* کارت صوت */
 body:not(.dark) .audio-box {
@@ -2029,7 +2044,7 @@ body:not(.dark) #reciterSelect {
 /* کارت آیات */
 body:not(.dark) .ayah-content {
     background: #fff8e9;
-    border: 1px solid #d6a443;
+  
     border-radius: 18px;
     padding: 20px;
     box-shadow: 0 5px 18px rgba(0, 14, 29, 0.12);
@@ -2211,7 +2226,7 @@ body:not(.dark) .page-navigation button:hover {
 
 .ayah-content {
     width: 100%;
-    padding: 30px 35px;
+    padding: 30px ;
     box-sizing: border-box;
 }
 
@@ -2236,6 +2251,9 @@ body:not(.dark) .page-navigation button:hover {
     border: 2px solid #D6A443;
     border-radius: 25px;
     box-sizing: border-box;
+}
+.dark .audio-controls {
+    background-color: #002817;
 }
 
 /* نوار پیشرفت صوت */
@@ -2502,6 +2520,1285 @@ body:not(.dark) .page-navigation button:hover {
         width: 100%;
     }
 }
+@media screen and (max-width: 600px) {
+
+    .arabic-line {
+        text-align: right;
+        text-align-last: right;
+    }
+
+    .ayah-unit {
+        display: inline;
+    }
+
+    .ayah-number {
+        margin: 0 4px;
+        vertical-align: middle;
+    }
+
+}
+/* اصلاح فاصله شماره آیات در موبایل */
+@media screen and (max-width: 600px) {
+
+    .arabic-line {
+        direction: rtl;
+        text-align: right !important;
+        text-align-last: right;
+        word-spacing: normal;
+    }
+
+    .ayah-unit {
+        display: inline !important;
+        white-space: normal;
+    }
+
+    .ayah-text {
+        display: inline;
+    }
+
+    .ayah-number {
+        display: inline-block;
+        margin: 0 5px;
+        vertical-align: middle;
+        white-space: nowrap;
+    }
+}
+@media screen and (max-width: 600px) {
+
+    .arabic-line {
+        direction: rtl;
+        text-align: right;
+    }
+
+    .ayah-unit {
+        direction: rtl;
+        unicode-bidi: isolate;
+        display: inline;
+    }
+
+    .ayah-text {
+        direction: rtl;
+        unicode-bidi: isolate;
+    }
+
+    .ayah-number {
+        direction: ltr;
+        unicode-bidi: isolate;
+        display: inline-block;
+        vertical-align: middle;
+        margin-inline-start: 5px;
+        white-space: nowrap;
+    }
+}
+/* طراحی آیات به سبک قرآن چاپی */
+
+#ayahs {
+    direction: rtl;
+    text-align: justify;
+    text-align-last: center;
+    padding: 30px 25px;
+    background: #FFF8E9;
+    border-radius: 18px;
+}
+
+.arabic-line {
+    direction: rtl;
+    text-align: justify;
+    text-align-last: center;
+    font-size: 32px;
+    line-height: 2.8;
+    color: #182c3d;
+    word-spacing: normal;
+}
+
+.ayah-unit {
+    display: inline;
+    white-space: normal;
+    cursor: pointer;
+}
+
+.ayah-end {
+    display: inline-flex;
+    align-items: center;
+    direction: rtl;
+    white-space: nowrap;
+    gap: 5px;
+}
+
+.ayah-number {
+    display: inline-flex;
+    width: 29px;
+    height: 29px;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    border: 1.5px solid #D6A443;
+    border-radius: 50%;
+    background: #FFF8E9;
+    color: #A87927;
+    font-size: 13px;
+    line-height: 1;
+    vertical-align: middle;
+}
+
+@media (max-width: 600px) {
+    #ayahs {
+        padding: 15px 10px;
+    }
+
+    .arabic-line {
+        font-size: 25px;
+        line-height: 2.6;
+    }
+
+    .ayah-number {
+        width: 23px;
+        height: 23px;
+        font-size: 11px;
+    }
+}
+/* کوچک‌تر کردن نوشته‌های آیات */
+
+#ayahs .arabic-line {
+    font-size: 28px;
+    line-height: 2.3;
+}
+
+#ayahs {
+    padding: 20px 18px;
+}
+
+@media (max-width: 600px) {
+    #ayahs .arabic-line {
+        font-size: 23px;
+        line-height: 2.2;
+    }
+
+    #ayahs {
+        padding: 12px 8px;
+    }
+}
+#ayahs .arabic-line {
+    font-family: 'Amiri Quran', serif;
+    font-size: 27px;
+    line-height: 2;
+    text-align: justify;
+    text-align-last: center;
+    word-spacing: 0;
+}
+
+@media (max-width: 600px) {
+    #ayahs .arabic-line {
+        font-size: 23px;
+        line-height: 1.9;
+    }
+}
+/* صفحه‌بندی قرآن مانند مصحف چاپی */
+
+#ayahs {
+    background: #FFFDF5;
+    padding: 25px 20px;
+    border: 1px solid #E2D8C3;
+    border-radius: 8px;
+    direction: rtl;
+}
+
+#ayahs .mushaf-line {
+    font-family: 'Amiri Quran', serif;
+    font-size: 27px;
+    line-height: 2.2;
+    text-align: justify;
+    text-align-last: justify;
+    direction: rtl;
+    margin: 0;
+    padding: 2px 0;
+    color: black;
+}
+
+#ayahs .mushaf-word {
+    cursor: pointer;
+    color: black;
+}
+
+#ayahs .mushaf-surah-header {
+    text-align: center;
+    font-family: 'Amiri Quran', serif;
+    font-size: 25px;
+    font-weight: bold;
+    color: #8A6A2F;
+    border: 1px solid #D6A443;
+    border-radius: 8px;
+    padding: 8px;
+    margin: 12px 0;
+}
+
+#ayahs .mushaf-basmala {
+    text-align: center;
+    font-family: 'Amiri Quran', serif;
+    font-size: 27px;
+    line-height: 2.2;
+    margin: 10px 0;
+    color: #000;
+}
+
+@media (max-width: 600px) {
+    #ayahs {
+        padding: 15px 10px;
+    }
+
+    #ayahs .mushaf-line {
+        font-size: 21px;
+        line-height: 2.3;
+    }
+
+    #ayahs .mushaf-surah-header {
+        font-size: 21px;
+    }
+
+    #ayahs .mushaf-basmala {
+        font-size: 22px;
+    }
+}
+/* تنظیم صفحه مانند قرآن چاپی */
+
+#ayahs {
+    max-width: 950px;
+    margin: 20px auto;
+    padding: 25px 35px;
+    box-sizing: border-box;
+}
+
+#ayahs .mushaf-line {
+    width: 100%;
+    font-size: 29px;
+    line-height: 2.4;
+    text-align: justify;
+    text-align-last: justify;
+    word-spacing: 2px;
+    white-space: normal;
+}
+
+#ayahs .mushaf-surah-header {
+    margin: 15px auto 25px;
+}
+
+@media (max-width: 600px) {
+    #ayahs {
+        width: 100%;
+        padding: 15px 12px;
+    }
+
+    #ayahs .mushaf-line {
+        font-size: 21px;
+        line-height: 2.5;
+        word-spacing: 0;
+    }
+}
+#ayahs .mushaf-line {
+    display: block;
+    width: 100%;
+    text-align: center !important;
+    text-align-last: center !important;
+    word-spacing: normal;
+    line-height: 2.2;
+    margin: 0 auto;
+    padding: 3px 0;
+}
+#ayahs .mushaf-ayah-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 27px;
+    height: 27px;
+    border: 1.5px solid #B68B3C;
+    border-radius: 50%;
+    color: #8A682E;
+    font-family: 'Amiri Quran', serif;
+    font-size: 17px;
+    margin: 0 4px;
+    vertical-align: middle;
+}
+#ayahs .mushaf-ayah-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 29px;
+    height: 29px;
+    box-sizing: border-box;
+
+    line-height: 1;
+    text-align: center;
+    direction: ltr;
+
+    padding: 0;
+    margin: 0 4px;
+
+    border: 1.5px solid #B68B3C;
+    border-radius: 50%;
+
+    color: #8A682E;
+    font-family: 'Amiri Quran', serif;
+    font-size: 17px;
+    vertical-align: middle;
+}
+#ayahs .mushaf-ayah-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 29px;
+    height: 29px;
+    border: 1.5px solid #B68B3C;
+    border-radius: 50%;
+    box-sizing: border-box;
+    vertical-align: middle;
+    margin: 0 4px;
+    line-height: 1;
+}
+
+#ayahs .mushaf-number-text {
+    display: block;
+    line-height: 1;
+    transform: translateY(-4px);
+    font-size: 17px;
+}
+#ayahs {
+    width: 100%;
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 25px 35px;
+    box-sizing: border-box;
+}
+@media (max-width: 600px) {
+    #ayahs {
+        width: 100%;
+        padding: 15px 12px;
+    }
+}
+
+/* اصلاح عرض بخش قرآن */
+
+.section {
+    width: 100%;
+    grid-template-columns: 240px minmax(0, 1fr);
+}
+
+.ayah-audio-row {
+    width: 100%;
+    min-width: 0;
+}
+
+.ayah-content {
+    width: 100%;
+    min-width: 0;
+}
+
+#ayahs {
+    width: 100%;
+    max-width: none;
+    margin: 20px 0;
+    box-sizing: border-box;
+}
+.audio-box {
+    direction: ltr;
+    text-align: left;
+}
+
+.audio-box button,
+.audio-box input,
+.audio-box select {
+    direction: ltr;
+}
+#surahName {
+    display: none;
+}
+.ayah-translation {
+    display: block;
+    width: 100%;
+    direction: rtl;
+    text-align: right;
+    font-family: "Fira Sans", sans-serif;
+    font-size: 16px;
+    line-height: 2;
+    color: #315b45;
+    padding: 8px 12px;
+    margin: 8px 0 15px;
+    background: #f1f5ed;
+    border-radius: 8px;
+}
+/* اصلاح چیدمان قرآن در کمپیوتر */
+
+@media (min-width: 769px) {
+
+    .section {
+        display: grid;
+        grid-template-columns: 260px minmax(0, 1fr);
+        align-items: start;
+        gap: 20px;
+        width: 100%;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    .sidebar {
+        grid-column: 1;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .section1 {
+        grid-column: 2;
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .ayah-audio-row {
+        display: flex;
+        width: 100%;
+        min-width: 0;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    .ayah-content {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    #ayahs {
+        width: 100%;
+        max-width: 100%;
+        margin: 20px auto;
+        padding: 25px;
+        box-sizing: border-box;
+    }
+
+    #ayahs .mushaf-line {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+/* تنظیم نوشته‌های تفسیر در کمپیوتر */
+
+@media (min-width: 769px) {
+
+    .tafsir-box {
+        width: 100%;
+        max-width: 1200px;
+        margin: 30px auto;
+        padding: 25px;
+        box-sizing: border-box;
+    }
+
+    #tafsirContent {
+        width: 100%;
+        max-width: 100%;
+        padding: 25px;
+        box-sizing: border-box;
+        font-size: 17px;              
+        line-height: 2.2;
+        text-align: justify;
+        overflow-wrap: break-word;
+    }
+
+}
+
+/* طراحی زیبای انتخاب‌گرهای تفسیر */
+
+.tafsir-selectors {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    width: 95%;
+    max-width: 1200px;
+    margin: 30px auto 40px;
+    align-items: center;
+}
+
+.tafsir-select-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+    min-height: 65px;
+    padding: 8px 15px;
+    background: #102b46;
+    border: 1px solid #d6a443;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(16, 43, 70, 0.12);
+    transition: 0.3s ease;
+}
+
+.tafsir-select-item:hover {
+    border-color: #e7bd65;
+    box-shadow: 0 6px 16px rgba(214, 164, 67, 0.25);
+    transform: translateY(-3px);
+}
+
+.tafsir-select-item:focus-within {
+    border: 2px solid #d6a443;
+}
+
+.tafsir-select-item i {
+    flex-shrink: 0;
+    color: #e3b653;
+    font-size: 21px;
+}
+
+.tafsir-select-item select {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    margin: 0 !important;
+    padding: 12px 8px;
+    background: transparent;
+    color: #ffffff;
+    border: none;
+    outline: none;
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+    text-align: right;
+    direction: rtl;
+}
+
+.tafsir-select-item select option {
+    background: #102b46;
+    color: white;
+    padding: 12px;
+}
+
+/* حالت موبایل */
+@media (max-width: 768px) {
+    .tafsir-selectors {
+        grid-template-columns: 1fr;
+        width: 100%;
+        gap: 12px;
+    }
+
+    .tafsir-select-item {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+/* حالت تاریک */
+.dark .tafsir-select-item {
+    background: #062d20;
+}
+
+.dark .tafsir-select-item select option {
+    background: #062d20;
+    color: white;
+}
+/* Tafsir selectors - final design */
+body .tafsir-box .tafsir-selectors {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 18px;
+    width: 95%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+body .tafsir-box .tafsir-select-item {
+    display: flex;
+    align-items: center;
+    height: 65px;
+    min-width: 0;
+    padding: 8px 15px;
+    background: #102b46 !important;
+    border: 1px solid #D6A443;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+body .tafsir-box .tafsir-select-item i {
+    color: #E5B957;
+    font-size: 20px;
+}
+
+body .tafsir-box .tafsir-select-item select {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    height: 100%;
+    padding: 8px;
+    margin: 0;
+    border: none;
+    outline: none;
+    background: transparent !important;
+    color: white !important;
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+body .tafsir-box .tafsir-select-item select option {
+    background: #102b46;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    body .tafsir-box .tafsir-selectors {
+        grid-template-columns: 1fr !important;
+    }
+}
+.tafsir-selectors {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    width: 95%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
 
 
+.tafsir-select-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+    height: 65px;
+    padding: 10px 15px;
+    background: #102b46;
+    border: 1px solid #D6A443;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+.dark .tafsir-select-item{
+    background-color: #002817;
+}
 
+.tafsir-select-item:hover {
+    background: #173c5c;
+    transform: translateY(-3px);
+}
+
+.tafsir-select-item i {
+    color: #E5B957;
+    font-size: 22px;
+}
+
+.tafsir-select-item select {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    height: 100%;
+    padding: 8px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: white;
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.tafsir-select-item select option {
+    background: #102b46;
+    color: white;
+}
+
+.dark .tafsir-select-item select option {
+        background: #002817;
+}
+@media (max-width: 768px) {
+    .tafsir-selectors {
+        grid-template-columns: 1fr;
+    }
+}
+/* Dark Mode - Tafsir Selectors */
+
+body.dark .tafsir-select-item {
+    background: #C0CA9D;
+    border-color: #D6A443;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+body.dark .tafsir-select-item:hover {
+    background: #D5DEC0;
+}
+
+body.dark .tafsir-select-item i {
+    color: #173C2B;
+}
+
+body.dark .tafsir-select-item select {
+    color: #173C2B;
+}
+
+body.dark .tafsir-select-item select option {
+    background: #C0CA9D;
+    color: #173C2B;
+}
+/* Fix Dark Mode - Tafsir */
+
+body.dark .tafsir-box .tafsir-select-item {
+    background: #C0CA9D !important;
+    border-color: #D6A443;
+}
+
+body.dark .tafsir-box .tafsir-select-item:hover {
+    background: #D5DEC0 !important;
+}
+
+body.dark .tafsir-box .tafsir-select-item i {
+    color: #173C2B !important;
+}
+
+body.dark .tafsir-box .tafsir-select-item select {
+    color: #173C2B !important;
+}
+
+body.dark .tafsir-box .tafsir-select-item select option {
+    background: #C0CA9D !important;
+    color: #173C2B !important;
+}
+
+/* =========================
+   AUDIO PAGE
+========================= */
+
+.audio-page {
+    width: 70%;
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 30px;
+    background: #f8f5ed;
+    border-radius: 20px;
+    color: #021223;
+}
+
+.audio-page-header {
+    text-align: center;
+    margin-bottom: 45px;
+    
+}
+#selecting{
+    text-align: center;
+}
+.audio-page-header h1 {
+    color: #b88932;
+    font-size: 32px;
+    padding-top: 40px;
+}
+
+.audio-page-header p {
+    color: #555;
+}
+
+/* Reciters */
+
+.reciters-section h2,
+.audio-selection h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #021d35;
+}
+
+.reciters-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.reciter-card {
+    background: white;
+    padding: 15px;
+    border-radius: 16px;
+    text-align: center;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: 0.3s;
+}
+
+.reciter-card:hover {
+    transform: translateY(-6px);
+    border-color: #d6a443;
+}
+
+.reciter-card.active {
+    border-color: #d6a443;
+    background: #fff8e9;
+}
+
+.reciter-card img {
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 12px;
+}
+
+.reciter-card h3 {
+    font-size: 15px;
+}
+
+/* Selection */
+
+.audio-selection {
+    margin-top: 50px;
+}
+
+.selection-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.selection-item {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.selection-item label {
+    font-weight: bold;
+}
+
+.selection-item select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d6a443;
+    border-radius: 10px;
+    font-size: 16px;
+    background: white;
+    outline: none;
+}
+
+/* Audio Player */
+
+.audio-player-section {
+    margin-top: 45px;
+    padding: 30px;
+    background: #021d35;
+    color: white;
+    border-radius: 18px;
+    text-align: center;
+}
+body .dark .audio-player-section {
+    background: #003B1F;
+}
+.audio-player-section h2 {
+    color: #e0b65d;
+    margin-bottom: 25px;
+}
+
+.audio-player-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.audio-player-controls button {
+    border: none;
+    cursor: pointer;
+    color: #e0b65d;
+    background: transparent;
+    font-size: 25px;
+}
+
+.audio-player-controls #playBtn {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background: #d6a443;
+    color: #021223;
+    font-size: 25px;
+}
+
+#progress {
+    width: 100%;
+    accent-color: #d6a443;
+    cursor: pointer;
+}
+
+.audio-time {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .audio-page {
+        width: 94%;
+        padding: 18px;
+        margin: 25px auto;
+        margin-top: 50px;
+    }
+
+    .audio-page-header h1 {
+        font-size: 25px;
+    }
+
+    .reciters-list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .reciter-card img {
+        width: 95px;
+        height: 95px;
+    }
+
+    .reciter-card h3 {
+        font-size: 13px;
+    }
+
+    .selection-row {
+        grid-template-columns: 1fr;
+    }
+
+    .audio-player-section {
+        padding: 20px;
+    }
+}
+
+/* Beautiful Audio Player */
+
+.audio-player-section {
+    margin-top: 50px;
+    padding: 35px;
+    background: linear-gradient(145deg, #03182c, #082b43);
+    color: white;
+    border: 1px solid rgba(214, 164, 67, 0.4);
+    border-radius: 25px;
+    box-shadow: 0 12px 30px rgba(2, 18, 35, 0.2);
+    text-align: center;
+}
+
+.audio-player-section h2 {
+    color: #e4b957;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.audio-player-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin: 30px 0;
+}
+
+.audio-player-controls button {
+    border: none;
+    cursor: pointer;
+    color: #e4b957;
+    background: transparent;
+    font-size: 25px;
+    transition: 0.3s;
+}
+
+.audio-player-controls button:hover {
+    transform: scale(1.15);
+    color: white;
+}
+
+.audio-player-controls #playBtn {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #f0c66b, #c89535);
+    color: #03182c;
+    font-size: 27px;
+    box-shadow: 0 5px 18px rgba(214, 164, 67, 0.3);
+}
+
+#progress {
+    width: 100%;
+    height: 7px;
+    accent-color: #e4b957;
+    cursor: pointer;
+}
+
+.audio-time {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 12px;
+    color: #e7e7e7;
+    font-size: 14px;
+}
+
+.audio-volume {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    max-width: 300px;
+    margin: 28px auto 0;
+    color: #e4b957;
+}
+
+.audio-volume input {
+    width: 100%;
+    accent-color: #e4b957;
+    cursor: pointer;
+}
+
+.audio-volume i {
+    font-size: 18px;
+}
+
+@media (max-width: 600px) {
+
+    .audio-player-section {
+        padding: 25px 18px;
+        border-radius: 18px;
+    }
+
+    .audio-player-section h2 {
+        font-size: 22px;
+    }
+
+    .audio-player-controls {
+        gap: 22px;
+    }
+
+    .audio-player-controls #playBtn {
+        width: 65px;
+        height: 65px;
+    }
+
+    .audio-volume {
+        max-width: 240px;
+    }
+}
+@media(max-width:900px){
+
+      .reciters-list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+}
+/* Dark Mode - Audio Page */
+
+body.dark .audio-page {
+    background: #102b20;
+    color: #f1f1e8;
+}
+
+body.dark .audio-page-header h1,
+body.dark .audio-page-header p {
+    color: #f1f1e8;
+}
+
+body.dark .reciter-card {
+    background: #183b2d;
+    color: #ffffff;
+    border: 1px solid #35634c;
+}
+
+body.dark .audio-selection {
+    background: #183b2d;
+    color: #ffffff;
+}
+
+body.dark .selection-item select {
+    background: #102b20;
+    color: #ffffff;
+    border: 1px solid #c9a34b;
+}
+
+body.dark .audio-player-section {
+    background: linear-gradient(145deg, #102b20, #183b2d);
+    color: #ffffff;
+}
+body.dark .intekhabsurah{
+       color: #fff;
+}
+body.dark .qaria{
+    color: #fff;
+}
+.intekhabsurah{
+   padding-top: 20px;
+}
+#audioAyah{
+    text-align: center;
+}
+#surahp{
+    text-align: center;
+}
+.moon{
+    position: absolute;
+    left: 60px;
+    top: 10px;
+    color: #fff;
+      display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+   
+}
+
+
+#ayahin{
+    text-align: center;
+}
+
+/* Audio page controls - isolated styles */
+
+.audio-page-body .moon {
+    direction: ltr;
+}
+
+.audio-page-body .moon {
+    position: absolute;
+    top: 10px;
+    left: 40px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    z-index: 1001;
+    
+}
+
+.audio-page-body .icon-moon {
+    width: 60px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px 10px;
+    border: 1px solid #fff;
+    border-radius: 30px;
+    color: #fff;
+    cursor: pointer;
+
+}
+
+.audio-page-body .language-box {
+    position: relative;
+}
+
+.audio-page-body .langu {
+    width: 60px;
+    height: 40px;
+    border: 1px solid #d6a443;
+    border-radius: 30px;
+    background: #000;
+    color: white;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+
+.audio-page-body .language-menu {
+    display: none;
+    position: absolute;
+
+
+    top: 52px;
+    left: 0;
+    width: 100px;
+    padding: 5px;
+    background: #103e2e;
+    border: 1px solid #d6a443;
+    border-radius: 14px;
+    z-index: 1002;
+}
+
+.audio-page-body .language-menu.active {
+    display: flex;
+    flex-direction: column;
+}
+
+.audio-page-body .language-menu button {
+    width: 100%;
+    padding: 9px 4px;
+    border: none;
+    border-radius: 10px;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.audio-page-body .language-menu button:hover {
+    background: #d6a443;
+    color: #062d20;
+}
+
+
+#audio{
+    position: absolute;
+    left: 10px;
+    top: 15px;
+    font-size: 20px;
+    color: #fff;
+}
+/* Fix language menu on desktop */
+@media (min-width: 1101px) {
+    .contianer {
+        position: relative;
+        z-index: 1000;
+    }
+
+    .contianer .controls {
+        position: relative;
+        z-index: 1001;
+    }
+
+    .contianer .language-box {
+        position: relative;
+        z-index: 1002;
+    }
+
+    .contianer .language-menu {
+        top: calc(100% + 8px);
+        left: 0;
+        z-index: 1003;
+    }
+}
+@media (max-width: 768px) {
+
+    #ayahs {
+        padding: 5px !important;
+        margin: 0 !important;
+        line-height: 1.3 !important;
+    }
+
+    #ayahs .arabic-line,
+    #ayahs .arabic-ayah,
+    #ayahs .ayah-unit {
+        line-height: 1.3 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    #ayahs .arabic-line {
+        display: block;
+    }
+}
+@media (max-width: 768px) {
+
+    #ayahs {
+        padding: 8px !important;
+    }
+
+    #ayahs .mushaf-line {
+        font-size: 23px !important;
+        line-height: 1.9 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        text-align: justify;
+    }
+
+    #ayahs .mushaf-word {
+        line-height: 1.9 !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+}
